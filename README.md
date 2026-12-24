@@ -10,7 +10,7 @@
 
 I build detection systems, forensic context, controlled validation, cyberdeception, data workflows, and practical software. My public repositories are **case files**: architecture, reasoning, sanitized evidence, and engineering decisions from private personal implementations.
 
-[Portfolio](https://y-zahidi.github.io) · [LinkedIn](https://www.linkedin.com/in/yassir-zahidi/) · [Experience](https://www.linkedin.com/in/yassir-zahidi/) · [Email](mailto:yassirzahidi8@gmail.com)
+[Portfolio](https://y-zahidi.github.io) · [LinkedIn](https://www.linkedin.com/in/yassir-zahidi/) · [Email](mailto:yassirzahidi8@gmail.com)
 
 ---
 
