@@ -1,92 +1,60 @@
 # Yassir Zahidi
 
-**Security engineering student building systems that turn observed behavior into evidence, decisions, and stronger controls.**
+**Cybersecurity engineering student in Rabat, Morocco. I build detection labs, test them in authorized environments, and turn the gaps into better rules.**
 
-> **FIELD MANUAL / 01**
->
-> Observe → Model → Validate → Harden
+🟢 **Open to a security engineering internship** in detection, forensics, validation, or hardening. Remote, Europe, or Morocco.
 
-![Animated identity shell: whoami, focus, stack, method, and availability](assets/identity-shell.gif)
+[Portfolio](https://y-zahidi.github.io) · [LinkedIn](https://www.linkedin.com/in/yassir-zahidi/)
 
-I build detection systems, forensic context, controlled validation, cyberdeception, data workflows, and practical software. My public repositories are **case files**: architecture, reasoning, sanitized evidence, and engineering decisions from private personal implementations.
+![Animated terminal introducing Yassir Zahidi: security engineering, detection, forensics, controlled testing and hardening](assets/identity-shell.gif)
 
-[Portfolio](https://y-zahidi.github.io) · [LinkedIn](https://www.linkedin.com/in/yassir-zahidi/) · [Email](mailto:yassirzahidi8@gmail.com)
+## At a glance
 
----
+- 🎓 Computer engineering student, with a Specialized Technician diploma in Cybersecurity
+- 🛡️ Built a multi-layer SIEM with Wazuh, Suricata, Sysmon, MISP, and FortiGate during a security internship (May 2024)
+- 🎧 Handled N1/N2 support incidents at ALTEN
+- 🌍 Arabic, French (DELF B2), and English
 
-## What I build
+## Security projects
 
-I connect telemetry, controlled scenarios, forensic context, detection logic, triage, and hardening into a repeatable engineering loop. A control is unfinished until it produces useful evidence, supports a decision, and survives revalidation.
+| Project | What it shows | Built with |
+|:--|:--|:--|
+| **[home-lab-siem](https://github.com/y-zahidi/home-lab-siem)** | A SIEM lab with 5 custom Wazuh rules mapped to MITRE ATT&CK, documented with [triage playbooks](https://github.com/y-zahidi/home-lab-siem/blob/main/docs/detections.md) | Wazuh, Suricata, Sysmon, Docker |
+| **[DECEPTR-UNIFIED](https://github.com/y-zahidi/DECEPTR-UNIFIED)** | Architecture for a platform linking decoys, forensics, and threat intelligence | Cyberdeception, DFIR, OpenCTI |
+| **[plsql-siem-database](https://github.com/y-zahidi/plsql-siem-database)** | A security-event database with chained audit hashes, ETL, and dashboards | PostgreSQL, MongoDB, Python |
+| **[ctf-writeups](https://github.com/y-zahidi/ctf-writeups)** | Hack The Box and TryHackMe write-ups, with defensive takeaways | Attack-path analysis |
+| **[pentest-cheatsheet](https://github.com/y-zahidi/pentest-cheatsheet)** | Seven reference files for authorized testing, from recon to post-exploitation | Nmap, Burp Suite, BloodHound |
 
-![Validation loop: observe, model, validate, harden](assets/diagrams/validation-loop-transparent.png)
+### How I work
 
-| Step | Practical question |
+Every test should end in a better control. I measure what a system can see, test it in a lab, fix what it missed, and test it again.
+
+**Instrument → Model → Validate → Observe → Decide → Harden → repeat**
+
+## Software and data projects
+
+| Project | What it is | Built with |
+|:--|:--|:--|
+| **[HTMLCamp](https://github.com/y-zahidi/HTMLCamp)** · [live demo](https://htmlcamp.free.nf) | A web-development learning platform with an in-browser code editor | PHP, MySQL, JavaScript |
+| **[Rabat Cultural Website](https://github.com/y-zahidi/Rabat-Cultural-Website)** · [live site](https://rabatculture.lovestoblog.com) | A tourism site for Rabat, built as a custom block theme | WordPress, PHP, CSS |
+| **[eduflow-lms](https://github.com/y-zahidi/eduflow-lms)** | A learning management system with roles, notifications, and tests | ASP.NET Core, EF Core |
+| **[FacturationPro](https://github.com/y-zahidi/FacturationPro-Enterprise)** | A Windows billing and inventory application | C++, VCL, SQLite |
+| **[water-stress-morocco-analytics](https://github.com/y-zahidi/water-stress-morocco-analytics)** | A data warehouse and dashboards built on synthetic data | MySQL, QlikView, Python |
+| **[travaux-pratiques](https://github.com/y-zahidi/travaux-pratiques)** | 13 Kotlin and Android exercises | Kotlin, Android XML |
+
+> Several projects are portfolio showcases: they publish the architecture, screenshots, and selected code, while the full source stays private.
+
+## Toolbox
+
+| Area | Tools |
 |:--|:--|
-| **Observe** | What signal, behavior, or failure is actually visible? |
-| **Model** | What boundary, path, or data relationship explains it? |
-| **Validate** | Can the control be tested in an authorized, repeatable scenario? |
-| **Harden** | What changed after the evidence, and how will it be rechecked? |
+| **Detection** | Wazuh, Suricata, Sysmon, MISP, Sigma, MITRE ATT&CK |
+| **Testing** | Nmap, Burp Suite, Metasploit, BloodHound, Nessus |
+| **Systems and network** | Linux, Windows Server, FortiGate, Docker |
+| **Development** | Python, Bash, SQL, PHP, JavaScript, C++, C#, Kotlin |
 
----
+**Certifications include** Fortinet NSE 1–3, ICSI CNSS, EC-Council Network Defense Essentials, Google IT Support, and Linux Essentials. Details are on [LinkedIn](https://www.linkedin.com/in/yassir-zahidi/).
 
-## Selected case files
+## Let's talk
 
-### 01 / [DECEPTR-UNIFIED](https://github.com/y-zahidi/DECEPTR-UNIFIED)
-
-**Cyberdeception · DFIR · CTI correlation · controlled validation**
-
-A unified platform design connecting decoy interaction, forensic collection, threat-intelligence context, and controlled validation. The public case file presents architecture, trust boundaries, sanitized configuration patterns, and engineering decisions behind a private implementation.
-
-### 02 / [home-lab-siem](https://github.com/y-zahidi/home-lab-siem)
-
-**Wazuh · Suricata · Sysmon · MISP · MITRE ATT&CK**
-
-A telemetry and detection laboratory where controlled scenarios become evidence, evidence becomes context, and context informs triage and hardening.
-
-### 03 / [Authorized security learning](https://github.com/y-zahidi/ctf-writeups)
-
-**CTF methodology · attack-path analysis · defensive takeaways**
-
-Owned labs, CTFs, and explicitly permitted environments are used to understand observability gaps, detection opportunities, and control trade-offs. Supporting reference notes are available in the [pentest-cheatsheet](https://github.com/y-zahidi/pentest-cheatsheet).
-
-[Browse all public repositories →](https://github.com/y-zahidi?tab=repositories)
-
----
-
-## Public evidence boundary
-
-A showcase is not a source-code dump. Each public artifact is designed to be useful, honest, and technically reviewable without exposing operational material.
-
-| Public case-file evidence | Kept private by design |
-|:--|:--|
-| Architecture and trust boundaries | Complete implementation source |
-| Sanitized configuration examples | Credentials, keys, and private infrastructure |
-| Validation scenarios and design notes | Privileged deployment automation |
-| Detection logic and engineering outcomes | Sensitive tuning and private datasets |
-| Redacted screenshots and lessons learned | Confidential third-party material |
-
----
-
-## Beyond security systems
-
-The wider portfolio demonstrates product and data engineering through [HTMLCamp](https://github.com/y-zahidi/HTMLCamp), [water-stress-morocco-analytics](https://github.com/y-zahidi/water-stress-morocco-analytics), [FacturationPro-Enterprise](https://github.com/y-zahidi/FacturationPro-Enterprise), [EduFlow](https://github.com/y-zahidi/eduflow-lms), and the [Rabat Cultural Website](https://github.com/y-zahidi/Rabat-Cultural-Website).
-
-These projects cover full-stack architecture, identity and access, dashboards, ETL, business workflows, accessibility, Linux operations, and reporting interfaces.
-
----
-
-## Engineering principles
-
-1. **Evidence before assertion.**
-2. **An authorized scenario is a test case for the control.**
-3. **Every alert needs context, a triage action, and a false-positive story.**
-4. **A control is not complete until it has been revalidated.**
-5. **Private implementation does not mean vague explanation.**
-
----
-
-## Connect
-
-I am based in Morocco and building toward security engineering opportunities focused on detection, forensics, controlled validation, hardening, and practical systems engineering.
-
-[Portfolio](https://y-zahidi.github.io) · [LinkedIn](https://www.linkedin.com/in/yassir-zahidi/) · [Email](mailto:yassirzahidi8@gmail.com) · [GitHub](https://github.com/y-zahidi)
+Hiring an intern, or want a second opinion on a detection rule? Message me on [LinkedIn](https://www.linkedin.com/in/yassir-zahidi/).
