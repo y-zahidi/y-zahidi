@@ -1,13 +1,20 @@
-<a href="https://y-zahidi.github.io">
-<picture>
-<source media="(max-width: 600px)" srcset="assets/zellige/hero-mobile.svg">
-<img src="assets/zellige/hero.svg" width="100%" alt="Yassir Zahidi. I set tiles where attacks slip through. An animated Moroccan zellige mosaic: red signals travel through the gaps between tiles until one of five gold tiles, each a published Wazuh rule, catches them.">
-</picture>
-</a>
+<a href="https://y-zahidi.github.io"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/zellige/hero-mobile-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/zellige/hero-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/zellige/hero-dark.svg"><img src="assets/zellige/hero-light.svg" width="100%" alt="Yassir Zahidi. I set tiles where attacks slip through. An animated Moroccan zellige mosaic: red signals travel through the gaps between tiles until one of five gold tiles, each a published Wazuh rule, catches them."></picture></a>
 
 **Computer engineering student at ISMAGI in Rabat, Morocco, specialised in cybersecurity.** The mosaic is zellige, Morocco's traditional tilework. It is also how I see detection: every rule is a tile, and attacks live in the gaps. The five tiles that turn gold are [five Wazuh rules I published](https://github.com/y-zahidi/home-lab-siem/blob/main/config/wazuh/rules/local_rules.xml).
 
 🟢 **Open to a security engineering internship.** Remote, Europe, or Morocco. [Portfolio](https://y-zahidi.github.io) · [LinkedIn](https://www.linkedin.com/in/yassir-zahidi/)
+
+## The five tiles
+
+Each one is a Wazuh rule I wrote. Pick a tile to open its triage playbook.
+
+<p align="center">
+<a href="https://github.com/y-zahidi/home-lab-siem/blob/main/docs/detections.md#100100--ssh-brute-force-t1110001"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/zellige/rule-100100-dark.svg"><img src="assets/zellige/rule-100100-light.svg" width="124" alt="Rule 100100: SSH brute force. Open its triage playbook."></picture></a>
+<a href="https://github.com/y-zahidi/home-lab-siem/blob/main/docs/detections.md#100101--suspicious-powershell-t1059001"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/zellige/rule-100101-dark.svg"><img src="assets/zellige/rule-100101-light.svg" width="124" alt="Rule 100101: Suspicious PowerShell. Open its triage playbook."></picture></a>
+<a href="https://github.com/y-zahidi/home-lab-siem/blob/main/docs/detections.md#100102--port-scan-from-a-single-source-t1046"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/zellige/rule-100102-dark.svg"><img src="assets/zellige/rule-100102-light.svg" width="124" alt="Rule 100102: Port scan. Open its triage playbook."></picture></a>
+<a href="https://github.com/y-zahidi/home-lab-siem/blob/main/docs/detections.md#100103--file-integrity-violation-in-protected-paths-t1565001"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/zellige/rule-100103-dark.svg"><img src="assets/zellige/rule-100103-light.svg" width="124" alt="Rule 100103: Protected file changed. Open its triage playbook."></picture></a>
+<a href="https://github.com/y-zahidi/home-lab-siem/blob/main/docs/detections.md#100104--probable-web-shell-upload-t1505003"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/zellige/rule-100104-dark.svg"><img src="assets/zellige/rule-100104-light.svg" width="124" alt="Rule 100104: Probable web shell upload. Open its triage playbook."></picture></a>
+</p>
 
 ## Your turn: triage this alert
 
@@ -64,63 +71,32 @@ You find one, on a service account. Now what?
 
 ## Security work
 
-<table>
-<tr>
-<td width="104"><a href="https://github.com/y-zahidi/home-lab-siem"><img src="assets/zellige/tile-home-lab-siem.svg" width="88" alt=""></a></td>
-<td><strong><a href="https://github.com/y-zahidi/home-lab-siem">home-lab-siem</a></strong><br>A SIEM lab with 5 custom Wazuh rules mapped to MITRE ATT&CK, each with a <a href="https://github.com/y-zahidi/home-lab-siem/blob/main/docs/detections.md">triage playbook</a>. These are the five gold tiles above.<br><sub>Wazuh · Suricata · Docker</sub></td>
-</tr>
-<tr>
-<td width="104"><a href="https://github.com/y-zahidi/DECEPTR-UNIFIED"><img src="assets/zellige/tile-deceptr.svg" width="88" alt=""></a></td>
-<td><strong><a href="https://github.com/y-zahidi/DECEPTR-UNIFIED">DECEPTR-UNIFIED</a></strong><br>Architecture for a platform linking decoys, forensics, and threat intelligence.<br><sub>Cyberdeception · DFIR · OpenCTI</sub></td>
-</tr>
-<tr>
-<td width="104"><a href="https://github.com/y-zahidi/plsql-siem-database"><img src="assets/zellige/tile-plsql.svg" width="88" alt=""></a></td>
-<td><strong><a href="https://github.com/y-zahidi/plsql-siem-database">plsql-siem-database</a></strong><br>A security-event database with chained audit hashes, ETL, and dashboards.<br><sub>PostgreSQL · MongoDB · Python</sub></td>
-</tr>
-<tr>
-<td width="104"><a href="https://github.com/y-zahidi/ctf-writeups"><img src="assets/zellige/tile-ctf.svg" width="88" alt=""></a></td>
-<td><strong><a href="https://github.com/y-zahidi/ctf-writeups">ctf-writeups</a></strong><br>Hack The Box Lame and TryHackMe Blue, each ending with what a defender should take from it.<br><sub>Attack-path analysis</sub></td>
-</tr>
-<tr>
-<td width="104"><a href="https://github.com/y-zahidi/pentest-cheatsheet"><img src="assets/zellige/tile-pentest.svg" width="88" alt=""></a></td>
-<td><strong><a href="https://github.com/y-zahidi/pentest-cheatsheet">pentest-cheatsheet</a></strong><br>Seven reference files for authorized testing, from recon to post-exploitation.<br><sub>Nmap · Burp Suite · BloodHound</sub></td>
-</tr>
-</table>
+<p align="center">
+<a href="https://github.com/y-zahidi/home-lab-siem"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/zellige/card-home-lab-siem-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/zellige/card-home-lab-siem-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/zellige/card-home-lab-siem-wide-dark.svg"><img src="assets/zellige/card-home-lab-siem-wide-light.svg" width="664" alt="home-lab-siem: a SIEM lab with five custom Wazuh rules, each mapped to MITRE ATT&CK and documented for the analyst. Wazuh, Suricata, Docker."></picture></a>
+<a href="https://github.com/y-zahidi/DECEPTR-UNIFIED"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/zellige/card-deceptr-dark.svg"><img src="assets/zellige/card-deceptr-light.svg" width="330" alt="DECEPTR-UNIFIED: architecture linking decoys, forensics, and threat intelligence. Cyberdeception, DFIR, OpenCTI."></picture></a>
+<a href="https://github.com/y-zahidi/plsql-siem-database"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/zellige/card-plsql-dark.svg"><img src="assets/zellige/card-plsql-light.svg" width="330" alt="plsql-siem-database: security events with chained audit hashes, ETL, and dashboards. PostgreSQL, MongoDB, Python."></picture></a>
+<a href="https://github.com/y-zahidi/ctf-writeups"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/zellige/card-ctf-dark.svg"><img src="assets/zellige/card-ctf-light.svg" width="330" alt="ctf-writeups: Hack The Box Lame and TryHackMe Blue, seen from the defender's side too."></picture></a>
+<a href="https://github.com/y-zahidi/pentest-cheatsheet"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/zellige/card-pentest-dark.svg"><img src="assets/zellige/card-pentest-light.svg" width="330" alt="pentest-cheatsheet: seven reference files for authorized testing, recon to post-exploitation. Nmap, Burp Suite, BloodHound."></picture></a>
+</p>
 
 ## Software and data
 
-<table>
-<tr>
-<td width="104"><a href="https://github.com/y-zahidi/HTMLCamp"><img src="assets/zellige/tile-htmlcamp.svg" width="88" alt=""></a></td>
-<td><strong><a href="https://github.com/y-zahidi/HTMLCamp">HTMLCamp</a></strong> · <a href="https://htmlcamp.free.nf">live demo</a><br>A web-development learning platform with an in-browser code editor.<br><sub>PHP · MySQL · JavaScript</sub></td>
-</tr>
-<tr>
-<td width="104"><a href="https://github.com/y-zahidi/Rabat-Cultural-Website"><img src="assets/zellige/tile-rabat.svg" width="88" alt=""></a></td>
-<td><strong><a href="https://github.com/y-zahidi/Rabat-Cultural-Website">Rabat Cultural Website</a></strong> · <a href="https://rabatculture.lovestoblog.com">live site</a><br>A tourism site for Rabat, built as a custom block theme.<br><sub>WordPress · PHP · CSS</sub></td>
-</tr>
-<tr>
-<td width="104"><a href="https://github.com/y-zahidi/eduflow-lms"><img src="assets/zellige/tile-eduflow.svg" width="88" alt=""></a></td>
-<td><strong><a href="https://github.com/y-zahidi/eduflow-lms">eduflow-lms</a></strong><br>A learning management system with roles, notifications, and tests.<br><sub>ASP.NET Core · EF Core</sub></td>
-</tr>
-<tr>
-<td width="104"><a href="https://github.com/y-zahidi/FacturationPro-Enterprise"><img src="assets/zellige/tile-facturation.svg" width="88" alt=""></a></td>
-<td><strong><a href="https://github.com/y-zahidi/FacturationPro-Enterprise">FacturationPro</a></strong><br>A Windows billing and inventory application.<br><sub>C++ · VCL · SQLite</sub></td>
-</tr>
-<tr>
-<td width="104"><a href="https://github.com/y-zahidi/water-stress-morocco-analytics"><img src="assets/zellige/tile-water.svg" width="88" alt=""></a></td>
-<td><strong><a href="https://github.com/y-zahidi/water-stress-morocco-analytics">water-stress-morocco-analytics</a></strong><br>A data warehouse and dashboards built on synthetic data.<br><sub>MySQL · QlikView · Python</sub></td>
-</tr>
-<tr>
-<td width="104"><a href="https://github.com/y-zahidi/travaux-pratiques"><img src="assets/zellige/tile-kotlin.svg" width="88" alt=""></a></td>
-<td><strong><a href="https://github.com/y-zahidi/travaux-pratiques">travaux-pratiques</a></strong><br>13 Kotlin and Android exercises.<br><sub>Kotlin · Android XML</sub></td>
-</tr>
-</table>
+<p align="center">
+<a href="https://github.com/y-zahidi/HTMLCamp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/zellige/card-htmlcamp-dark.svg"><img src="assets/zellige/card-htmlcamp-light.svg" width="330" alt="HTMLCamp: learn web development with an in-browser code editor. PHP, MySQL, JavaScript."></picture></a>
+<a href="https://github.com/y-zahidi/Rabat-Cultural-Website"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/zellige/card-rabat-dark.svg"><img src="assets/zellige/card-rabat-light.svg" width="330" alt="Rabat Cultural Website: a tourism site for Rabat, on a custom block theme. WordPress, PHP, CSS."></picture></a>
+<a href="https://github.com/y-zahidi/eduflow-lms"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/zellige/card-eduflow-dark.svg"><img src="assets/zellige/card-eduflow-light.svg" width="330" alt="eduflow-lms: a learning platform with roles, notifications, and tests. ASP.NET Core, EF Core."></picture></a>
+<a href="https://github.com/y-zahidi/FacturationPro-Enterprise"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/zellige/card-facturation-dark.svg"><img src="assets/zellige/card-facturation-light.svg" width="330" alt="FacturationPro: a Windows billing and inventory application. C++, VCL, SQLite."></picture></a>
+<a href="https://github.com/y-zahidi/water-stress-morocco-analytics"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/zellige/card-water-dark.svg"><img src="assets/zellige/card-water-light.svg" width="330" alt="water-stress-morocco-analytics: a data warehouse and dashboards on synthetic data. MySQL, QlikView, Python."></picture></a>
+<a href="https://github.com/y-zahidi/travaux-pratiques"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/zellige/card-kotlin-dark.svg"><img src="assets/zellige/card-kotlin-light.svg" width="330" alt="travaux-pratiques: 13 Kotlin and Android exercises. Kotlin, Android XML."></picture></a>
+</p>
+
+**Try them live:** [HTMLCamp](https://htmlcamp.free.nf) · [Rabat Cultural Website](https://rabatculture.lovestoblog.com)
 
 <sub>Several projects are portfolio showcases: they publish the architecture, screenshots, and selected code, while the full source stays private.</sub>
 
 ## How a tile gets set
 
-<p align="center"><img src="assets/zellige/loop.svg" width="560" alt="A six-step loop: Instrument, Model, Validate, Observe, Decide, Harden, then back to the start."></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/zellige/loop-dark.svg"><img src="assets/zellige/loop-light.svg" width="560" alt="A six-step loop: Instrument, Model, Validate, Observe, Decide, Harden, then back to the start."></picture></p>
 
 I measure what a system can see, test it in a lab, fix what it missed, and test it again.
 
@@ -141,6 +117,6 @@ I measure what a system can see, test it in a lab, fix what it missed, and test 
 
 ## One tile is missing
 
-<a href="https://www.linkedin.com/in/yassir-zahidi/"><img src="assets/zellige/last-tile.svg" width="100%" alt="A finished mosaic with one empty space, and a gold tile dropping into it."></a>
+<a href="https://www.linkedin.com/in/yassir-zahidi/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/zellige/last-tile-dark.svg"><img src="assets/zellige/last-tile-light.svg" width="100%" alt="A finished mosaic with one empty space, and a gold tile dropping into it."></picture></a>
 
 If your security team has a gap this shape, [message me on LinkedIn](https://www.linkedin.com/in/yassir-zahidi/).
