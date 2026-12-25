@@ -1,12 +1,12 @@
-<a href="https://y-zahidi.github.io"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/zellige/hero-mobile-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/zellige/hero-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/zellige/hero-dark.svg"><img src="assets/zellige/hero-light.svg" width="100%" alt="Yassir Zahidi. I set tiles where attacks slip through. An animated Moroccan zellige mosaic: red signals travel through the gaps between tiles until one of five gold tiles, each a published Wazuh rule, catches them."></picture></a>
+<a href="https://y-zahidi.github.io"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/zellige/hero-mobile-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/zellige/hero-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/zellige/hero-dark.svg"><img src="assets/zellige/hero-light.svg" width="100%" alt="Yassir Zahidi. I set tiles where attacks slip through. An animated Moroccan zellige mosaic: red signals travel through the gaps between tiles until one of five gold tiles, each an attack my Wazuh rules detect, catches them."></picture></a>
 
-**Computer engineering student at ISMAGI in Rabat, Morocco, specialised in cybersecurity.** The mosaic is zellige, Morocco's traditional tilework. It is also how I see detection: every rule is a tile, and attacks live in the gaps. The five tiles that turn gold are [five Wazuh rules I published](https://github.com/y-zahidi/home-lab-siem/blob/main/config/wazuh/rules/local_rules.xml).
+**Computer engineering student at ISMAGI in Rabat, Morocco, specialised in cybersecurity.** The mosaic is zellige, Morocco's traditional tilework. It is also how I see detection: every rule is a tile, and attacks live in the gaps. The five tiles that turn gold are the attacks covered by [six Wazuh rules I published](https://github.com/y-zahidi/home-lab-siem/blob/main/config/wazuh/rules/local_rules.xml).
 
 🟢 **Open to a security engineering internship.** Remote, Europe, or Morocco. [Portfolio](https://y-zahidi.github.io) · [LinkedIn](https://www.linkedin.com/in/yassir-zahidi/)
 
 ## The five tiles
 
-Each one is a Wazuh rule I wrote. Pick a tile to open its triage playbook.
+Each one is an attack my Wazuh rules detect. Pick a tile to open its triage playbook.
 
 <p align="center">
 <a href="https://github.com/y-zahidi/home-lab-siem/blob/main/docs/detections.md#100100--ssh-brute-force-t1110001"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/zellige/rule-100100-dark.svg"><img src="assets/zellige/rule-100100-light.svg" width="124" alt="Rule 100100: SSH brute force. Open its triage playbook."></picture></a>
@@ -55,7 +55,7 @@ You find one, on a service account. Now what?
 <summary>Escalate immediately</summary>
 <br>
 
-🟨 **Tile set.** Success after brute force means valid accounts are in play (`T1078`), and a service account is reason enough to escalate by itself. That is my real playbook: [read all five](https://github.com/y-zahidi/home-lab-siem/blob/main/docs/detections.md).
+🟨 **Tile set.** Success after brute force means valid accounts are in play (`T1078`), and a service account is reason enough to escalate by itself. That is my real playbook: [read them all](https://github.com/y-zahidi/home-lab-siem/blob/main/docs/detections.md).
 
 </details>
 
@@ -72,7 +72,7 @@ You find one, on a service account. Now what?
 ## Security work
 
 <p align="center">
-<a href="https://github.com/y-zahidi/home-lab-siem"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/zellige/card-home-lab-siem-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/zellige/card-home-lab-siem-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/zellige/card-home-lab-siem-wide-dark.svg"><img src="assets/zellige/card-home-lab-siem-wide-light.svg" width="664" alt="home-lab-siem: a SIEM lab with five custom Wazuh rules, each mapped to MITRE ATT&CK and documented for the analyst. Wazuh, Suricata, Docker."></picture></a>
+<a href="https://github.com/y-zahidi/home-lab-siem"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/zellige/card-home-lab-siem-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/zellige/card-home-lab-siem-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/zellige/card-home-lab-siem-wide-dark.svg"><img src="assets/zellige/card-home-lab-siem-wide-light.svg" width="664" alt="home-lab-siem: a SIEM lab with six custom Wazuh rules, each mapped to MITRE ATT&CK and documented for the analyst. Wazuh, Suricata, Docker."></picture></a>
 <a href="https://github.com/y-zahidi/DECEPTR-UNIFIED"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/zellige/card-deceptr-dark.svg"><img src="assets/zellige/card-deceptr-light.svg" width="330" alt="DECEPTR-UNIFIED: architecture linking decoys, forensics, and threat intelligence. Cyberdeception, DFIR, OpenCTI."></picture></a>
 <a href="https://github.com/y-zahidi/plsql-siem-database"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/zellige/card-plsql-dark.svg"><img src="assets/zellige/card-plsql-light.svg" width="330" alt="plsql-siem-database: security events with chained audit hashes, ETL, and dashboards. PostgreSQL, MongoDB, Python."></picture></a>
 <a href="https://github.com/y-zahidi/ctf-writeups"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/zellige/card-ctf-dark.svg"><img src="assets/zellige/card-ctf-light.svg" width="330" alt="ctf-writeups: Hack The Box Lame and TryHackMe Blue, seen from the defender's side too."></picture></a>
